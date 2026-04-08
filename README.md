@@ -1,6 +1,9 @@
 ## Hey, I'm Tyler
 
-I'm Tyler. Currently studying Data Science at Saddleback College. This year I've integrated Foxglove into SC Robotics, launched a vertical business, and am building trading tools for Polymarket. Presenting my research on informed trading at the Bay Honors Symposium at Stanford this May. Always down to chat about prediction markets, robotics, or poker.
+I’m a first year currently studying Data Science and robotics at Saddleback College. 
+This year I've developed custom Foxglove for our Mars Rover at SC Robotics and managed student budget as an Officer of Finance. Right NOW, I'm learning Isaac ROS to improve our rover's autonomy systems. 
+
+Portfolio: https://tylervovan.com/
 
 ![GitHub followers](https://img.shields.io/github/followers/tylervovan?style=social)
 ![GitHub stars](https://img.shields.io/github/stars/tylervovan?affiliations=OWNER%2CCOLLABORATOR&style=social)
