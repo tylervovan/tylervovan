@@ -1,7 +1,7 @@
 ## Hey, I'm Tyler
 
 I’m a first year currently studying Data Science and robotics at Saddleback College. 
-This year I've developed custom Foxglove for our Mars Rover at SC Robotics and managed student budget as an Officer of Finance. Right NOW, I'm learning Isaac ROS to improve our rover's autonomy systems. 
+This year I've developed custom Foxglove extensions for our Mars Rover at SC Robotics. Right NOW, I'm learning Isaac ROS to improve our rover's autonomy systems. 
 
 Portfolio: https://tylervovan.com/
 
