@@ -1,4 +1,4 @@
-Team Lead @ Saddleback Robotics
+# Team Lead @ Saddleback Robotics
 
 Portfolio: https://tylervovan.com/
 
