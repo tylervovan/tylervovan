@@ -1,7 +1,4 @@
-## Hey, I'm Tyler
-
-I’m a first year currently studying CE and robotics at Saddleback College. 
-This year I've developed custom Foxglove extensions for our Mars Rover at SC Robotics. Right NOW, I'm learning Isaac ROS to improve our rover's autonomy systems. 
+Team Lead @ Saddleback Robotics
 
 Portfolio: https://tylervovan.com/
 
