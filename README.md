@@ -1,12 +1,9 @@
 ## Hey, I'm Tyler
 
-I’m a first year currently studying Data Science and robotics at Saddleback College. 
+I’m a first year currently studying CE and robotics at Saddleback College. 
 This year I've developed custom Foxglove extensions for our Mars Rover at SC Robotics. Right NOW, I'm learning Isaac ROS to improve our rover's autonomy systems. 
 
 Portfolio: https://tylervovan.com/
-
-![GitHub followers](https://img.shields.io/github/followers/tylervovan?style=social)
-![GitHub stars](https://img.shields.io/github/stars/tylervovan?affiliations=OWNER%2CCOLLABORATOR&style=social)
 
 ### Tech Stack
 
@@ -19,7 +16,6 @@ Portfolio: https://tylervovan.com/
 **Frameworks & Technologies**
 
 [![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white)](https://ros.org)
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org)
 
 **Developer Tools**
 
@@ -30,16 +26,9 @@ Portfolio: https://tylervovan.com/
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com)
 [![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)](https://sentry.io)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docker.com)
-[![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com)
 [![Resend](https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white)](https://resend.com)
 [![Stripe](https://img.shields.io/badge/Stripe-008CDD?style=for-the-badge&logo=stripe&logoColor=white)](https://stripe.com)
 [![RevenueCat](https://img.shields.io/badge/RevenueCat-F25A5A?style=for-the-badge&logo=revenuecat&logoColor=white)](https://revenuecat.com)
-[![PostHog](https://img.shields.io/badge/PostHog-000000?style=for-the-badge&logo=posthog&logoColor=white)](https://posthog.com)
-
-### Currently
-
-- **SC Robotics** — Mars rover software (ROS 2, Mission Control GUI)
-- **Peptide Place** — B2B2C marketplace (Technical Cofounder)
 
 ### Connect
 
